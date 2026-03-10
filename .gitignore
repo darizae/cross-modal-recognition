@@ -1,0 +1,10 @@
+.mxbiflow/
+.venv/
+.idea/
+__pycache__/
+*.pyc
+data/
+log/
+config/mxbi.json
+config/mxbi_panel.json
+config/session.json
