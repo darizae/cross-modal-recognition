@@ -5,6 +5,7 @@ __pycache__/
 *.pyc
 data/
 log/
+config/cross_modal_recognition.json
 config/mxbi.json
 config/mxbi_panel.json
 config/session.json
