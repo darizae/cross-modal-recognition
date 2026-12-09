@@ -218,7 +218,7 @@ dependencies = [
 requires-dist = [
     { name = "mxbiflow", editable = "../mxbiflow" },
     { name = "numpy", specifier = ">=2.3.3" },
-    { name = "pillow", specifier = ">=11.3.0" },
+    { name = "pillow", specifier = ">=13.0.0,<14" },
     { name = "pydantic", specifier = ">=2.11.7" },
 ]
 
